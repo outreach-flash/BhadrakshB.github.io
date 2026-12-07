@@ -1,0 +1,9 @@
+{
+	"name": "bhadrakshb-github-io",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS"
+	}
+}
